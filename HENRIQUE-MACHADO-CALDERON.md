@@ -1,3 +1,2 @@
 ### O que dizer de uma pessoa tão espetacular? Bom, meu nome é Henrique Machado Calderon, mas meus amigos me chamam de peruano, por causa do meu avô que realmente nasceu no Peru. Como eu me pareço com ele, o apelido ficou fácil de se entender. Atualmente sou aluno de Ciência da Computação da Universidade Presbiteriana Mackenzie e me encontro no 4° semestre. Além de estudar, gosto muito de filmes, series, jogos eletrônicos e sempre que possível ficar com a minha família e amigos. Por fim, acredito que seja pertinente informar que eu tenho um coelho de estimação chamado Fred, o melhor animal de estimação que uma pessoa pode ter.  
 
-![](https://tenor.com/search/master-yoda-gifs)
