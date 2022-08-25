@@ -1,4 +1,4 @@
-# _WHO AM I?_
+##  _WHO AM I?_
 
 ### Bom, como está evidente, meu nome é Gabriel, mas boa parte dos meus amigos me chama de Claudio. Tenho 19 anos e entrei no Mackenzie no começo de 2021, em plena pandemia, esse é meu primeiro semestre 100% presencial. Gosto de assistir Fórmula 1, assistir séries de diversos gêneros e escutar podcasts de ciência (já devo ter visto todos os vídeos do ciência todo dia e escutado todos os episódios do podcast). Além disso, gosto de viajar com os amigos e com a família. Não existe uma versão minha no universo inteiro que recusaria um convite para ir para a praia. Para me acompanhar nas viagens em família, tenho minha guarda costas, uma cachorrinha fofinha e peludinha, mas não se engane, ela é um cão de caça, observação é uma lhasa de 70cm.__
 ![](https://c.tenor.com/sCp8fr5RnsYAAAAC/lewis-hamilton.gif)
